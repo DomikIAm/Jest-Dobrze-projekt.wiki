@@ -1,0 +1,1 @@
+Nasz projekt to stworzenie strony która nazywać będzie się "MangaMex". 
