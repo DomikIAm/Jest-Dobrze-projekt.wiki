@@ -1,1 +1,0 @@
-Nasz projekt to stworzenie strony która nazywać będzie się "MangaMex". Strona ma służyć jako sklep internetowy z mangami. Naszą strone mamy zamiar projektować z pomocą języków: HTML,CSS i JavaScript. Głównymi celami strony jest by była funkcjonalna i była jd essa.
